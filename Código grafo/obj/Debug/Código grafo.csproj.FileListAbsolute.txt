@@ -1,0 +1,8 @@
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\bin\Debug\Código grafo.exe.config
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\bin\Debug\Código grafo.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\bin\Debug\Código grafo.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\obj\Debug\Código grafo.csproj.AssemblyReference.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\obj\Debug\Código grafo.csproj.CoreCompileInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\obj\Debug\Código grafo.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\obj\Debug\Código grafo.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 10\Miércoles\Código grafo\obj\Debug\Código grafo.exe.config
